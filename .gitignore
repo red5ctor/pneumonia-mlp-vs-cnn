@@ -1,0 +1,66 @@
+# Данные и локальные выборки
+data/
+dataset/
+datasets/
+chest_xray/
+
+# Архивы
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.gz
+
+# Рентгеновские снимки и медицинские изображения
+*.jpeg
+*.jpg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.dcm
+*.dicom
+*.nii
+*.nii.gz
+
+# Исключение: итоговые графики проекта
+!assets/
+!assets/*.png
+
+# Веса моделей и чекпоинты
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.keras
+*.ckpt
+*.onnx
+*.pkl
+*.joblib
+
+# Окружение и секреты
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Кэш Python и Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Отчеты и текстовые документы
+*.docx
+*.doc
+*.pdf
+
+# Системные и IDE-файлы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
